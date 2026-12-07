@@ -1,0 +1,10 @@
+{
+    "version": "0.2.0",
+    "package": "https://github.com/Reklam-Co-in-Sweden-AB/costudio-releases/releases/download/v0.2.0/costudio-0.2.0.zip",
+    "signature": "gu7o+Z7S7C6xTylZbFpAdug0Zxv2BBHAqpRSB4zfloRMBlvK1eQPaHVybRbl5zIN1dGTTvws80zkx61fEwYXDA==",
+    "requires": "6.9",
+    "requires_php": "8.2",
+    "tested": "7.1",
+    "published": "2026-12-07 07:36:18",
+    "notes": "Första versionen med uppdateringar från byrån. Varumärkesportalen, bildbanken i AI:ns byggen och kontroll av typsnittsfiler."
+}
