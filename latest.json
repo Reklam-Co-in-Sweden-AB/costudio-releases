@@ -1,10 +1,10 @@
 {
-    "version": "0.3.12",
-    "package": "https://github.com/Reklam-Co-in-Sweden-AB/costudio-releases/releases/download/v0.3.12/costudio-0.3.12.zip",
-    "signature": "GJM/wLevMdF1fdi2W7GJiUqCQulknVap3JnXtadjmlh0qvOEhtrN8v/nTEqop+I/aF6n4G1PaQ0NRXhOv3xiCw==",
+    "version": "0.3.13",
+    "package": "https://github.com/Reklam-Co-in-Sweden-AB/costudio-releases/releases/download/v0.3.13/costudio-0.3.13.zip",
+    "signature": "XO6hSlHd2cpwo1i7OS5gbUUK5NljhtddkuQ89uaZIqZyQoeYrqyoiXDc3HJc7bOGezFUOD12OltzVLY9aaneDA==",
     "requires": "6.9",
     "requires_php": "8.2",
     "tested": "7.1",
-    "published": "2026-12-09 07:55:29",
-    "notes": "Rättar gradienter per skärmstorlek och hoppar över rader med nästlade kolumner"
+    "published": "2026-12-09 07:59:52",
+    "notes": "Varje block används högst en gång på en ny sida"
 }
