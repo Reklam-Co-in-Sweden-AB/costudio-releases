@@ -1,10 +1,10 @@
 {
-    "version": "0.3.29",
-    "package": "https://github.com/Reklam-Co-in-Sweden-AB/costudio-releases/releases/download/v0.3.29/costudio-0.3.29.zip",
-    "signature": "8d8gGiewOROYXDqMi08++jK6xpDLzvmy2v0LDV/3k4Lx2Kh7DueVeCqoMLHZaMSVbWPR4OLAlPWhht2bzcfnDw==",
+    "version": "0.3.30",
+    "package": "https://github.com/Reklam-Co-in-Sweden-AB/costudio-releases/releases/download/v0.3.30/costudio-0.3.30.zip",
+    "signature": "VOiR0Qctce2A8dOe18C0wAIZjCd2QWHORvnBxYovaraVQwU9b9yKqQFoizYa+O0w7AhOJk7T4n1/hF52eiS/AQ==",
     "requires": "6.9",
     "requires_php": "8.2",
     "tested": "7.1",
-    "published": "2026-12-09 13:19:16",
-    "notes": "Studio kan använda bilder ur mediebiblioteket (bildbanken går först, bilder vars namn nämns i uppdraget hittas oavsett ålder, och varje sådan bild blir en kontrollpunkt). Be om något står överst på översikten."
+    "published": "2026-12-09 14:34:47",
+    "notes": "Inloggning med Google som alternativ till tjänstekontot"
 }
