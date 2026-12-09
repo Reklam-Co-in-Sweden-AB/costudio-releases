@@ -1,10 +1,10 @@
 {
-    "version": "0.3.16",
-    "package": "https://github.com/Reklam-Co-in-Sweden-AB/costudio-releases/releases/download/v0.3.16/costudio-0.3.16.zip",
-    "signature": "5fXgw/oiXdV/96RURA6+tWDarUlSuBCg3BhyUpCr+S39uprrlZXihYJ2JMaQsungyfsICvZsIQADuVTp0cNJCg==",
+    "version": "0.3.17",
+    "package": "https://github.com/Reklam-Co-in-Sweden-AB/costudio-releases/releases/download/v0.3.17/costudio-0.3.17.zip",
+    "signature": "3QI/J9gYJbAg+kwY+hrAqBMD3qkfKgBUdDtz5CUZk+7RZcUEmDtxbvgcFSseq6cWn4bAIt8kuAMmyi36ukQyAg==",
     "requires": "6.9",
     "requires_php": "8.2",
     "tested": "7.1",
-    "published": "2026-12-09 08:26:13",
-    "notes": "Ny sida kan utgå från en befintlig sida, tomma skal runt kolumner plattas ut, rubrikordning och regler för tillgänglighet och SEO"
+    "published": "2026-12-09 08:42:29",
+    "notes": "Rättar tomma rubriker när AI:n lägger rubriken i fel fält"
 }
