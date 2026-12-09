@@ -1,10 +1,10 @@
 {
-    "version": "0.3.23",
-    "package": "https://github.com/Reklam-Co-in-Sweden-AB/costudio-releases/releases/download/v0.3.23/costudio-0.3.23.zip",
-    "signature": "HLmuIVOMxy4FyS+9RS/DDGz49fKT1l7x6//dWv5hWJwgDxZgVrNczHMR3RC3JF65L/Zv17TJ6+yMqWLiAWu1Cg==",
+    "version": "0.3.24",
+    "package": "https://github.com/Reklam-Co-in-Sweden-AB/costudio-releases/releases/download/v0.3.24/costudio-0.3.24.zip",
+    "signature": "Q0/E1eTaBJdoZiPhmaN9IRIjCJkJyWWSfhlNJHPUA/maOsU5JYpDDL3Ty0tzNOqgs1AnA133BLrMQ/+zTAweAA==",
     "requires": "6.9",
     "requires_php": "8.2",
     "tested": "7.1",
-    "published": "2026-12-09 10:07:58",
-    "notes": "Studio i adminfältet och i sidbyggaren: utkast som väntar för sidan, Be Studio om något på den här sidan, och en varning när ändringar i sidbyggaren skulle krocka med ett utkast."
+    "published": "2026-12-09 10:24:24",
+    "notes": "Ändringar i sidbyggaren följer med när Studios nya sida godkänns, och rutan i sidbyggaren förklarar vad som gäller."
 }
