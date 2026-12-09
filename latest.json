@@ -1,10 +1,10 @@
 {
-    "version": "0.3.22",
-    "package": "https://github.com/Reklam-Co-in-Sweden-AB/costudio-releases/releases/download/v0.3.22/costudio-0.3.22.zip",
-    "signature": "2PAoqYaqxhjy/54C28QIHbA3m5gJU9RwRAcHmbeiynNQQ55swbdQkJPq1p+DDY9TjcNDVAp/nOE4C+VnqHycAg==",
+    "version": "0.3.23",
+    "package": "https://github.com/Reklam-Co-in-Sweden-AB/costudio-releases/releases/download/v0.3.23/costudio-0.3.23.zip",
+    "signature": "HLmuIVOMxy4FyS+9RS/DDGz49fKT1l7x6//dWv5hWJwgDxZgVrNczHMR3RC3JF65L/Zv17TJ6+yMqWLiAWu1Cg==",
     "requires": "6.9",
     "requires_php": "8.2",
     "tested": "7.1",
-    "published": "2026-12-09 10:01:11",
-    "notes": "Knapparna i Väntar på dig ligger på en rad under utkastet."
+    "published": "2026-12-09 10:07:58",
+    "notes": "Studio i adminfältet och i sidbyggaren: utkast som väntar för sidan, Be Studio om något på den här sidan, och en varning när ändringar i sidbyggaren skulle krocka med ett utkast."
 }
