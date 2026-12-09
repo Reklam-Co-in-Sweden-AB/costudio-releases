@@ -1,10 +1,10 @@
 {
-    "version": "0.3.18",
-    "package": "https://github.com/Reklam-Co-in-Sweden-AB/costudio-releases/releases/download/v0.3.18/costudio-0.3.18.zip",
-    "signature": "7Jt8f7r5PUmZpPIxEvQsTZNurqAFoKJZMk5TfGXLlrWUnHeEkqWv4FFxU6v0yoJhIxM3aAkMnwHsQZwtidSTBA==",
+    "version": "0.3.19",
+    "package": "https://github.com/Reklam-Co-in-Sweden-AB/costudio-releases/releases/download/v0.3.19/costudio-0.3.19.zip",
+    "signature": "hVI6rzJ9FqyXjvZoiGVM6TNeJVg7Z+KfMfpgmvzXX0d3oKdh8fpyxlTZ2MHPQb4pAFE16sVU1gBMaBRB9vqHDw==",
     "requires": "6.9",
     "requires_php": "8.2",
     "tested": "7.1",
-    "published": "2026-12-09 09:01:36",
-    "notes": "Gör om för utkast, och Studios frågor visas för sig"
+    "published": "2026-12-09 09:30:14",
+    "notes": "Studio läser nu egna moduler och moduler från andra tillägg ur deras fältbeskrivning, så fler sidor kan användas som förlaga. Personuppgifter följer med oförändrade."
 }
