@@ -1,10 +1,10 @@
 {
-    "version": "0.3.6",
-    "package": "https://github.com/Reklam-Co-in-Sweden-AB/costudio-releases/releases/download/v0.3.6/costudio-0.3.6.zip",
-    "signature": "tkszNZhEvrV3REBm3g+VYLC8in8fNOIaami8MO9KpnBiCNwBIrccMyt7r5BlEpwFm3Rkd1/KMNrmwRY+gl5oDA==",
+    "version": "0.3.7",
+    "package": "https://github.com/Reklam-Co-in-Sweden-AB/costudio-releases/releases/download/v0.3.7/costudio-0.3.7.zip",
+    "signature": "4Ahul5pRfrjRYsLuW1X3/8S+JBM6a3bCVz2zhqXh7GV9RGypjvvadxrDm/Ol5ADX5pdmKUZN+CZ+4AVGoSH7Bg==",
     "requires": "6.9",
     "requires_php": "8.2",
     "tested": "7.1",
-    "published": "2026-12-09 06:46:03",
-    "notes": "Besök från AI-tjänster per sida, flikar på översikten och tydligare val i Be om något."
+    "published": "2026-12-09 06:58:35",
+    "notes": "Gravity Forms räknas som förfrågningar"
 }
