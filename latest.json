@@ -1,10 +1,10 @@
 {
-    "version": "0.2.1",
-    "package": "https://github.com/Reklam-Co-in-Sweden-AB/costudio-releases/releases/download/v0.2.1/costudio-0.2.1.zip",
-    "signature": "Kg0rRqk0fvBNvMs/QEtXyiNWvKVpwLGXXU0/H+nyZpB9MW5MncuYLfjOSjT2YnvJLL36qxDAifPpinfNlI+0Dw==",
+    "version": "0.3.6",
+    "package": "https://github.com/Reklam-Co-in-Sweden-AB/costudio-releases/releases/download/v0.3.6/costudio-0.3.6.zip",
+    "signature": "tkszNZhEvrV3REBm3g+VYLC8in8fNOIaami8MO9KpnBiCNwBIrccMyt7r5BlEpwFm3Rkd1/KMNrmwRY+gl5oDA==",
     "requires": "6.9",
     "requires_php": "8.2",
     "tested": "7.1",
-    "published": "2026-12-07 07:37:12",
-    "notes": "Provar uppdateringskedjan från 0.2.0. Inga ändringar i funktionerna."
+    "published": "2026-12-09 06:46:03",
+    "notes": "Besök från AI-tjänster per sida, flikar på översikten och tydligare val i Be om något."
 }
