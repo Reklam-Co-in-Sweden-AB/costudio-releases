@@ -1,10 +1,10 @@
 {
-    "version": "0.3.9",
-    "package": "https://github.com/Reklam-Co-in-Sweden-AB/costudio-releases/releases/download/v0.3.9/costudio-0.3.9.zip",
-    "signature": "e2ZWQHWi0uNNTl6XQ0aoSekrBjyNPFllBSRu1cAW8ozteSRspY3TWLKZIA5MX5kmsMVhKP/JhMHzLLPcob84BQ==",
+    "version": "0.3.10",
+    "package": "https://github.com/Reklam-Co-in-Sweden-AB/costudio-releases/releases/download/v0.3.10/costudio-0.3.10.zip",
+    "signature": "ijC3Y3BDxXmcoX2qo4z8vnk6afNES0x342WDh2T5d9Bmqj/7qnUOrkU0NZeiCu/A7vC6a3+FZSNDCSy0RHMHBA==",
     "requires": "6.9",
     "requires_php": "8.2",
     "tested": "7.1",
-    "published": "2026-12-09 07:35:21",
-    "notes": "Tydligare översikt och undersidor: Väntar på dig först, avsnittsmeny, status på kopplingar"
+    "published": "2026-12-09 07:43:30",
+    "notes": "Blockbiblioteket tar rader med formulär, html och inläggslistor"
 }
