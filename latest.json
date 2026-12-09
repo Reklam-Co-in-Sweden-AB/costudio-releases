@@ -1,10 +1,10 @@
 {
-    "version": "0.3.25",
-    "package": "https://github.com/Reklam-Co-in-Sweden-AB/costudio-releases/releases/download/v0.3.25/costudio-0.3.25.zip",
-    "signature": "vFi3eB8d3OgtbbaIM6Aq/A3tL1PUj4MFU7Bw8xxckp+fUUsEtXslA5YdOH1xavyOw3+7ar9yeckPJ9WvW9SADg==",
+    "version": "0.3.26",
+    "package": "https://github.com/Reklam-Co-in-Sweden-AB/costudio-releases/releases/download/v0.3.26/costudio-0.3.26.zip",
+    "signature": "hqIApgrBBqEk3sUTU40QBVStj8TRVDqC5WqbYrOYl8gibWTHOUqd5OryrjZUrLJ7mCsVMoC9C0GU5HdTsEZ2Cg==",
     "requires": "6.9",
     "requires_php": "8.2",
     "tested": "7.1",
-    "published": "2026-12-09 10:28:00",
-    "notes": "Studio-rutan i sidbyggaren kan fällas ihop, och texten säger vad man ska trycka på."
+    "published": "2026-12-09 10:37:48",
+    "notes": "Skriv om utkastet direkt från förhandsgranskningen."
 }
