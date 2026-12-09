@@ -1,10 +1,10 @@
 {
-    "version": "0.3.20",
-    "package": "https://github.com/Reklam-Co-in-Sweden-AB/costudio-releases/releases/download/v0.3.20/costudio-0.3.20.zip",
-    "signature": "3c76RFk9otZTPRG++ZoYBWtDfsg6oWGapEwefpHXkd6fMYTuQKVTuXiRc0KpgHWsn1wjFx3OwQnOiEXsjl1iDw==",
+    "version": "0.3.21",
+    "package": "https://github.com/Reklam-Co-in-Sweden-AB/costudio-releases/releases/download/v0.3.21/costudio-0.3.21.zip",
+    "signature": "atLXpH0ApzrHexStnYArSKM1UoJ6zH0I1Yi77JJD0YftF1RGgQZA/xzkMLrZujWM7e8OSLJ9ThLKGA7EmCY9Bg==",
     "requires": "6.9",
     "requires_php": "8.2",
     "tested": "7.1",
-    "published": "2026-12-09 09:44:47",
-    "notes": "Studio arbetar i bakgrunden: en ruta visar stegen och texterna medan de skrivs, och kunden kan lämna sidan medan utkastet görs."
+    "published": "2026-12-09 09:47:49",
+    "notes": "Svar direkt i Studio undrar, och en sektion som AI:n lämnar ofullständig hoppas över i stället för att stoppa hela sidan."
 }
