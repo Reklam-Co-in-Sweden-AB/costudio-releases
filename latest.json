@@ -1,10 +1,10 @@
 {
-    "version": "0.3.11",
-    "package": "https://github.com/Reklam-Co-in-Sweden-AB/costudio-releases/releases/download/v0.3.11/costudio-0.3.11.zip",
-    "signature": "sixHpmk+N1ZuoGyZ+6zmgmFppit5E1QiQKlBAQ0cxxsiN2NUZIUUBmYCWdrtDpcvIrFALLZTy5572orP/RaKDQ==",
+    "version": "0.3.12",
+    "package": "https://github.com/Reklam-Co-in-Sweden-AB/costudio-releases/releases/download/v0.3.12/costudio-0.3.12.zip",
+    "signature": "GJM/wLevMdF1fdi2W7GJiUqCQulknVap3JnXtadjmlh0qvOEhtrN8v/nTEqop+I/aF6n4G1PaQ0NRXhOv3xiCw==",
     "requires": "6.9",
     "requires_php": "8.2",
     "tested": "7.1",
-    "published": "2026-12-09 07:50:25",
-    "notes": "Rättar kraschen när Studio bygger en ny sida av rader där en kolumngrupp saknar inställningar"
+    "published": "2026-12-09 07:55:29",
+    "notes": "Rättar gradienter per skärmstorlek och hoppar över rader med nästlade kolumner"
 }
