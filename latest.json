@@ -1,10 +1,10 @@
 {
-    "version": "0.3.8",
-    "package": "https://github.com/Reklam-Co-in-Sweden-AB/costudio-releases/releases/download/v0.3.8/costudio-0.3.8.zip",
-    "signature": "BGNnT4XOxkrwEzWBcS5KHLr5SjDc90VI5Vo2QUCbgy7vIhDIifyK6nwSiyuRBamn19C/2pYZENzKTwYJvKEYAA==",
+    "version": "0.3.9",
+    "package": "https://github.com/Reklam-Co-in-Sweden-AB/costudio-releases/releases/download/v0.3.9/costudio-0.3.9.zip",
+    "signature": "e2ZWQHWi0uNNTl6XQ0aoSekrBjyNPFllBSRu1cAW8ozteSRspY3TWLKZIA5MX5kmsMVhKP/JhMHzLLPcob84BQ==",
     "requires": "6.9",
     "requires_php": "8.2",
     "tested": "7.1",
-    "published": "2026-12-09 07:17:57",
-    "notes": "Alla Studio-sidor i Reklam & Co:s grafiska profil"
+    "published": "2026-12-09 07:35:21",
+    "notes": "Tydligare översikt och undersidor: Väntar på dig först, avsnittsmeny, status på kopplingar"
 }
