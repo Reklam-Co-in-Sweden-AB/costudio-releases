@@ -1,10 +1,10 @@
 {
-    "version": "0.3.7",
-    "package": "https://github.com/Reklam-Co-in-Sweden-AB/costudio-releases/releases/download/v0.3.7/costudio-0.3.7.zip",
-    "signature": "4Ahul5pRfrjRYsLuW1X3/8S+JBM6a3bCVz2zhqXh7GV9RGypjvvadxrDm/Ol5ADX5pdmKUZN+CZ+4AVGoSH7Bg==",
+    "version": "0.3.8",
+    "package": "https://github.com/Reklam-Co-in-Sweden-AB/costudio-releases/releases/download/v0.3.8/costudio-0.3.8.zip",
+    "signature": "BGNnT4XOxkrwEzWBcS5KHLr5SjDc90VI5Vo2QUCbgy7vIhDIifyK6nwSiyuRBamn19C/2pYZENzKTwYJvKEYAA==",
     "requires": "6.9",
     "requires_php": "8.2",
     "tested": "7.1",
-    "published": "2026-12-09 06:58:35",
-    "notes": "Gravity Forms räknas som förfrågningar"
+    "published": "2026-12-09 07:17:57",
+    "notes": "Alla Studio-sidor i Reklam & Co:s grafiska profil"
 }
