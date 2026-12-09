@@ -1,10 +1,10 @@
 {
-    "version": "0.3.28",
-    "package": "https://github.com/Reklam-Co-in-Sweden-AB/costudio-releases/releases/download/v0.3.28/costudio-0.3.28.zip",
-    "signature": "yVAv5xCd+PpZ42otD3f3A9VD3iSeG4CMSd0/bDcUcp2FIyL18Z50amEt4OX9DuIugyXSRaCHsfNHL+gQzX9PAw==",
+    "version": "0.3.29",
+    "package": "https://github.com/Reklam-Co-in-Sweden-AB/costudio-releases/releases/download/v0.3.29/costudio-0.3.29.zip",
+    "signature": "8d8gGiewOROYXDqMi08++jK6xpDLzvmy2v0LDV/3k4Lx2Kh7DueVeCqoMLHZaMSVbWPR4OLAlPWhht2bzcfnDw==",
     "requires": "6.9",
     "requires_php": "8.2",
     "tested": "7.1",
-    "published": "2026-12-09 11:15:43",
-    "notes": "Översikten får en sammanfattning under hälsningen och kompakta rader i Väntar på dig."
+    "published": "2026-12-09 13:19:16",
+    "notes": "Studio kan använda bilder ur mediebiblioteket (bildbanken går först, bilder vars namn nämns i uppdraget hittas oavsett ålder, och varje sådan bild blir en kontrollpunkt). Be om något står överst på översikten."
 }
