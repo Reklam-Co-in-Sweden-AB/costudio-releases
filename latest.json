@@ -1,10 +1,10 @@
 {
-    "version": "0.3.17",
-    "package": "https://github.com/Reklam-Co-in-Sweden-AB/costudio-releases/releases/download/v0.3.17/costudio-0.3.17.zip",
-    "signature": "3QI/J9gYJbAg+kwY+hrAqBMD3qkfKgBUdDtz5CUZk+7RZcUEmDtxbvgcFSseq6cWn4bAIt8kuAMmyi36ukQyAg==",
+    "version": "0.3.18",
+    "package": "https://github.com/Reklam-Co-in-Sweden-AB/costudio-releases/releases/download/v0.3.18/costudio-0.3.18.zip",
+    "signature": "7Jt8f7r5PUmZpPIxEvQsTZNurqAFoKJZMk5TfGXLlrWUnHeEkqWv4FFxU6v0yoJhIxM3aAkMnwHsQZwtidSTBA==",
     "requires": "6.9",
     "requires_php": "8.2",
     "tested": "7.1",
-    "published": "2026-12-09 08:42:29",
-    "notes": "Rättar tomma rubriker när AI:n lägger rubriken i fel fält"
+    "published": "2026-12-09 09:01:36",
+    "notes": "Gör om för utkast, och Studios frågor visas för sig"
 }
