@@ -1,10 +1,10 @@
 {
-    "version": "0.3.19",
-    "package": "https://github.com/Reklam-Co-in-Sweden-AB/costudio-releases/releases/download/v0.3.19/costudio-0.3.19.zip",
-    "signature": "hVI6rzJ9FqyXjvZoiGVM6TNeJVg7Z+KfMfpgmvzXX0d3oKdh8fpyxlTZ2MHPQb4pAFE16sVU1gBMaBRB9vqHDw==",
+    "version": "0.3.20",
+    "package": "https://github.com/Reklam-Co-in-Sweden-AB/costudio-releases/releases/download/v0.3.20/costudio-0.3.20.zip",
+    "signature": "3c76RFk9otZTPRG++ZoYBWtDfsg6oWGapEwefpHXkd6fMYTuQKVTuXiRc0KpgHWsn1wjFx3OwQnOiEXsjl1iDw==",
     "requires": "6.9",
     "requires_php": "8.2",
     "tested": "7.1",
-    "published": "2026-12-09 09:30:14",
-    "notes": "Studio läser nu egna moduler och moduler från andra tillägg ur deras fältbeskrivning, så fler sidor kan användas som förlaga. Personuppgifter följer med oförändrade."
+    "published": "2026-12-09 09:44:47",
+    "notes": "Studio arbetar i bakgrunden: en ruta visar stegen och texterna medan de skrivs, och kunden kan lämna sidan medan utkastet görs."
 }
